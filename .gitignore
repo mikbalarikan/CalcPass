@@ -1,0 +1,12 @@
+node_modules/
+dist/
+release/
+coverage/
+*.log
+.env*
+*.local
+src/notices.txt
+src/assets/kumpas.png
+.agents/
+.specify/
+.DS_Store

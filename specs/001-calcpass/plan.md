@@ -1,0 +1,2 @@
+# Teknik plan
+Codex + GitHub Spec Kit 1.5.1. TypeScript, React, Vite, matematik motoru mathjs. Hesap girdisi izin listeli ayrıştırıcıdan geçer. Uzun işlemler zaman sınırlı işçi içinde çalışır. Ortak tipler src/types.ts içindedir. Görünümler arasında tek yönlü veri aktarımı ve yerel tarayıcı kaydı kullanılır. Harici hizmet yok. Testler Node ve Playwright, kurulum npm ci. Kullanıcıya ait KUMPAS atlası isteğe bağlıdır.

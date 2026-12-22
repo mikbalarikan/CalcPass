@@ -1,0 +1,12 @@
+﻿CalcPass 1.0 • Windows x64
+
+1. ZIP arşivinin tamamını kendi klasörüne çıkarın.
+2. CalcPass.exe ile açın. Kurulum veya yönetici yetkisi gerekmez.
+3. Sunum sırasında “Üstte tut” ile pencereyi slaytların üzerinde sabitleyin.
+4. Yan panel düğmesiyle mini görünüm ve tam görünüm arasında geçin.
+5. Araçlar ve adım adım √5 dersi tam görünümde yer alır.
+
+Windows 10/11 x64, .NET Framework 4.8 ve Microsoft Edge WebView2 Runtime gerektirir.
+İmzalanmamış bir derlemedir. Tarayıcıda kullanmak için CalcPass.html dosyasını açın.
+Geçmiş cihazınızdaki kullanıcı profilinde saklanır. Tarayıcı ve masaüstü sürümleri
+ayrı geçmişler tutar. Uygulama içindeki Ayarlar menüsünde kaynak lisansları bulunur.
