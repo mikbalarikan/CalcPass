@@ -2,6 +2,10 @@
 
 Türkçe, çevrimdışı bilimsel hesap makinesi. Tarayıcıda çalışır. Windows sürümünde ders anlatırken pencereyi slaytların üzerinde tutabilirsiniz.
 
+**[Kurulumsuz HTML’yi indir](https://github.com/mikbalarikan/CalcPass/releases/latest/download/CalcPass.html)** · **[Windows x64 ZIP’i indir](https://github.com/mikbalarikan/CalcPass/releases/latest/download/CalcPass-Windows-x64.zip)** · [Sürüm notları](https://github.com/mikbalarikan/CalcPass/releases/latest)
+
+![CalcPass ekranında √5 için ilk yineleme ve 2,25 sonucu](docs/CalcPass-Onizleme.png)
+
 ## Hemen kullanın
 
 - **Tarayıcı** — Derlenmiş `CalcPass.html` dosyasını güncel Edge, Chrome veya Firefox ile açın. Sunucu, oturum veya internet bağlantısı gerekmez.
