@@ -2,7 +2,7 @@ import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
 const read = file => readFileSync(file, 'utf8').trim()
 const { packages } = JSON.parse(read('package-lock.json'))
 const mit = read('LICENSE')
-const sections = [mit, read('BRAND.md'), read('src/assets/COPYRIGHTS.txt'), read('src/assets/OFL.txt')]
+const sections = [mit, read('BRAND.md'), read('src/assets/OFL.txt')]
 for (const [folder, pkg] of Object.entries(packages)) {
   if (!folder || pkg.dev) continue
   const files = readdirSync(folder).filter(name => /^(licen[sc]e|notice|copyright)(\..+)?$/i.test(name))
